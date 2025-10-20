@@ -5,7 +5,7 @@
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    DesignWidget w;
-    w.show();
+    DesignWidget w1;
+    w1.show();
     return a.exec();
 }
